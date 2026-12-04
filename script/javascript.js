@@ -12,7 +12,7 @@ var flkty = new Flickity('.carousel', {
 
 var i = 0;
 var txt = 'Hi, my name is Anton and and I am learning to code almost on my own. Now I am looking for my first job as Trainee/Internship Frontend Developer. I believe that everything is just beginning and my career in IT will be filled with bright events and worthy projects.';
-var speed = 100;
+var speed = 35;
 
 function typeWriter() {
 
@@ -29,7 +29,7 @@ function signIn() {
 	
 	setTimeout(() => {
 		sign.style.opacity = 1;
-	}, 19500);
+	}, 13000);
 }
 
 function start() {
